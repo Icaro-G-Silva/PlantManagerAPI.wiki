@@ -1,2 +1,3 @@
 ## Welcome to the PlantManagerAPI wiki!
-Here's where gonna be the _documentation_.
+
+- [Github flow pattern](https://github.com/Icaro-G-Silva/PlantManagerAPI/wiki/Github-flow-pattern)
